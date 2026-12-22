@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Sekuya&display=swap');    
+h1{
+font-family:"Sekuya", system-ui;
+    text-align: center;
+}
+
+body {
+  background-color: #FFCC99;
+  margin: 0;
+  padding: 20px;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto; 
+}
+
+nav {
+  background-color: #000000; 
+  border-radius: 100px;
+ padding: 5px;
+  margin-bottom: 10px
+}
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+    justify-content: space-evenly;
+  gap: 25px;
+}
+
+nav a {
+  color: #FFFFFF;
+  text-decoration: none; 
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+.site-title{
+    font-size: 2rem; 
+text-align: center;
+
+}
